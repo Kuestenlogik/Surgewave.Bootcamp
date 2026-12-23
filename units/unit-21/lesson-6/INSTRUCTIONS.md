@@ -97,7 +97,7 @@ var configUpdates = new Dictionary<string, string>
     ["retention.ms"] = "1209600000"  // 14 days
 };
 
-var success = runtime.LogManager.UpdateTopicConfig("orders", configUpdates);
+var success = await runtime.LogManager.UpdateTopicConfigAsync("orders", configUpdates);
 Console.WriteLine($"\nConfig update success: {success}");
 
 // Verify the change

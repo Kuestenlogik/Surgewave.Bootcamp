@@ -70,11 +70,11 @@ public class Program
         // TODO 4: Update topic configuration
         // ===========================================
         // Change retention to 14 days (retention.ms = 1209600000)
-        // Use runtime.LogManager.UpdateTopicConfig()
+        // Use runtime.LogManager.UpdateTopicConfigAsync()
 
         Console.WriteLine("\n--- Update Configuration ---");
         // var configUpdates = new Dictionary<string, string> { ... };
-        // var success = runtime.LogManager.UpdateTopicConfig("orders", configUpdates);
+        // var success = await runtime.LogManager.UpdateTopicConfigAsync("orders", configUpdates);
 
         // ===========================================
         // TODO 5: Add partitions to a topic

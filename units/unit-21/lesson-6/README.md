@@ -33,7 +33,7 @@ sequenceDiagram
     B->>S: GetTopicConfig
     S-->>B: config
     A->>B: AlterConfigs
-    B->>S: UpdateTopicConfig
+    B->>S: UpdateTopicConfigAsync
 ```
 
 ## Key Admin Operations
