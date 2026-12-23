@@ -498,8 +498,8 @@ public class EdgeCaseTests
         await using var consumer = _fixture.CreateConsumer();
         var topic = $"test-large-{Guid.NewGuid():N}";
 
-        // Create a ~1MB message
-        var largePayload = new string('X', 1024 * 1024);
+        // Create a ~1MB message, just below the size a broker takes by default (message.max.bytes, 1048588 bytes)
+        var largePayload = new string('X', 1_000_000);
 
         // Act
         await producer.ProduceAsync(topic, "large-key", largePayload);

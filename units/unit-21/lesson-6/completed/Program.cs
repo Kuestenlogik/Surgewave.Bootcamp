@@ -109,7 +109,7 @@ public class Program
             ["retention.ms"] = "1209600000"  // 14 days
         };
 
-        var updateSuccess = runtime.LogManager.UpdateTopicConfig("orders", configUpdates);
+        var updateSuccess = await runtime.LogManager.UpdateTopicConfigAsync("orders", configUpdates);
         Console.WriteLine($"Config update success: {updateSuccess}");
 
         // Verify the change

@@ -8,6 +8,7 @@ using System.Text.Json;
 using Kuestenlogik.Surgewave.Core.Storage;
 using Kuestenlogik.Surgewave.Runtime;
 using Kuestenlogik.Surgewave.Client;
+using Kuestenlogik.Surgewave.Client.Native;
 using Kuestenlogik.Surgewave.Client.Abstractions;
 using Kuestenlogik.Surgewave.Broker;
 
